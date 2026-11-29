@@ -12,7 +12,7 @@ variable "namespace" {
 variable "storage_size" {
   description = "Storage required for persistent volume"
   type        = string
-  default     = "1Gi"
+  default     = "5Gi"
 }
 
 variable "storage_class" {
