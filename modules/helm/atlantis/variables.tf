@@ -24,7 +24,7 @@ variable "chart" {
 variable "ver" {
   description = "Version of chart"
   type        = string
-  default     = "7.8.0"
+  default     = "7.9.0"
 }
 
 variable "storageClass" {
