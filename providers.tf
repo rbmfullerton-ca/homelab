@@ -7,7 +7,7 @@
     }
     authentik = {
       source  = "goauthentik/authentik"
-      version = "~> 2026.8.0" # or latest
+      version = "~> 2026.11.0" # or latest
     }
     pihole = {
       source  = "ryanwholey/pihole"
