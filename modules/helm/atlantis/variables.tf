@@ -283,3 +283,8 @@ variable "client_secret_chaptarr-oidc" {
   type = string
   sensitive = true 
 }
+
+variable "client_secret_bazarr-oidc" { 
+  type = string
+  sensitive = true 
+}

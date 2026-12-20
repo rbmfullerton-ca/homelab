@@ -150,3 +150,23 @@ variable "redirect_uris_radarr-oidc" {
     "https://radarr.hozzlab.ca/signin-oidc"
   ]
 }
+
+variable "app_name_bazarr-oidc" {
+  description = "The name of the app/deployment"
+  type        = string
+  default     = "bazarr-oidc"
+}
+
+variable "client_secret_bazarr-oidc" {
+  description = "Client Secret"
+  type        = string
+  sensitive   = true
+}
+
+variable "redirect_uris_bazarr-oidc" {
+  description = "List Of Redirect URIs"
+  type        = list(string)
+  default     = [
+    "https://bazarr.hozzlab.ca/auth/oidc/callback"
+  ]
+}

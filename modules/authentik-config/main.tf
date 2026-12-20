@@ -270,3 +270,16 @@ module radarr-oidc {
   grant_types = ["authorization_code", "refresh_token"]
   email_scope_mapping_id = authentik_property_mapping_provider_scope.email_verified.id
 }
+
+module bazarr-oidc {
+  source = "./modules/oauth_bundle"
+  app_name      = var.app_name_bazarr-oidc
+  app_slug      = var.app_name_bazarr-oidc
+  require_homelab_ent_policy_id = authentik_policy_expression.require_homelab_ent.id
+  redirect_uris = var.redirect_uris_bazarr-oidc
+  token_validity = "hours=10"
+  client_secret  = var.client_secret_bazarr-oidc
+  signing_key = authentik_certificate_key_pair.signing.id
+  grant_types = ["authorization_code", "refresh_token"]
+  email_scope_mapping_id = authentik_property_mapping_provider_scope.email_verified.id
+}
