@@ -483,6 +483,18 @@ resource "helm_release" "deployment" {
     name  = "environmentSecrets[33].secretKeyRef.key"
     value = "TF_VAR_client_secret_bazarr-oidc"
   },
+  {
+    name  = "environmentSecrets[34].name"
+    value = "TF_VAR_client_secret_homarr-oidc"
+  },
+  {
+    name  = "environmentSecrets[34].secretKeyRef.name"
+    value = kubernetes_secret_v1.atlantis_terraform_secrets.metadata[0].name
+  },
+  {
+    name  = "environmentSecrets[34].secretKeyRef.key"
+    value = "TF_VAR_client_secret_homarr-oidc"
+  },
   ]
 
   set_sensitive = [{

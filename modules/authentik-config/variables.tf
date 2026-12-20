@@ -170,3 +170,23 @@ variable "redirect_uris_bazarr-oidc" {
     "https://bazarr.hozzlab.ca/auth/oidc/callback"
   ]
 }
+
+variable "app_name_homarr-oidc" {
+  description = "The name of the app/deployment"
+  type        = string
+  default     = "homarr-oidc"
+}
+
+variable "client_secret_homarr-oidc" {
+  description = "Client Secret"
+  type        = string
+  sensitive   = true
+}
+
+variable "redirect_uris_homarr-oidc" {
+  description = "List Of Redirect URIs"
+  type        = list(string)
+  default     = [
+    "https://homarr.hozzlab.ca/api/auth/callback/oidc"
+  ]
+}

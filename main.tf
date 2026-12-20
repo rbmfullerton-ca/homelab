@@ -30,6 +30,7 @@ module "authentik" {
   client_secret_chaptarr-oidc = var.client_secret_chaptarr-oidc
   client_secret_radarr-oidc = var.client_secret_radarr-oidc
   client_secret_bazarr-oidc = var.client_secret_bazarr-oidc
+  client_secret_homarr-oidc = var.client_secret_homarr-oidc
   # optionally, pass variables expected by your module here
 }
 
@@ -256,6 +257,7 @@ module "atlantis-helm" {
   client_secret_radarr-oidc = var.client_secret_radarr-oidc
   client_secret_chaptarr-oidc = var.client_secret_chaptarr-oidc
   client_secret_bazarr-oidc = var.client_secret_bazarr-oidc
+  client_secret_homarr-oidc = var.client_secret_homarr-oidc
 }
 
 module "longhorn-helm" {

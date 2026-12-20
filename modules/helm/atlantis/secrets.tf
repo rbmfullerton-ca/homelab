@@ -40,6 +40,7 @@ resource "kubernetes_secret_v1" "atlantis_terraform_secrets" {
     "TF_VAR_client_secret_radarr-oidc" = var.client_secret_radarr-oidc
     "TF_VAR_client_secret_chaptarr-oidc" = var.client_secret_chaptarr-oidc
     "TF_VAR_client_secret_bazarr-oidc" = var.client_secret_bazarr-oidc
+    "TF_VAR_client_secret_homarr-oidc" = var.client_secret_homarr-oidc
   }
 
   type = "Opaque"
