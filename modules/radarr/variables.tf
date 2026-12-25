@@ -30,7 +30,7 @@ variable "image" {
 variable "image_version" {
   description = "Version of container image"
   type        = string
-  default     = "version-7.0.3.10918"
+  default     = "version-7.1.2.11103"
 }
 
 variable "mount_path" {
